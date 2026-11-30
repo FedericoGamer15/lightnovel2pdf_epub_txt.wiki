@@ -4,7 +4,7 @@
 
 ## 1. Instalación (30 segundos)
 
-1. Descarga **`novel-scraper-pro-v7.5.0.zip`** desde [Releases](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/releases/latest) y **descomprímelo** en una carpeta fija.
+1. Descarga **`novel-scraper-pro-v*.zip`** desde [Releases](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/releases/latest/latest) y **descomprímelo** en una carpeta fija.
 2. Abre la página de extensiones de tu navegador:
 
 | Navegador | Dirección a abrir |

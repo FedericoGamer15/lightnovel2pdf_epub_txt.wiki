@@ -69,3 +69,6 @@ modal deploy modal_app.py
    - Scegli la concorrenza (**`3x Consigliato`**, fino a `6x`) e avvia il download *(500 capitoli in ~1,5 minuti con backoff automatico anti-Cloudflare `429`)*.
 2. **Turbo Fetch (Veloce — Sequenziale):** da usare dal Capitolo 1 se l'indice è impaginato.
 3. **Browser (Anti-blocco):** fallback per siti con Cloudflare restrittivo o SPA.
+
+> **Come funzionano indice e modalità parallela:** cliccando **Auto-Rileva** sulla pagina indice/copertina, l'estensione rileva automaticamente tutti i link dei capitoli (invertendo le liste decrescenti in `1 -> N`) e ispeziona il Capitolo 1 se manca il selettore del testo. Se l'indice è diviso su più pagine, usa **Turbo Fetch** dal Capitolo 1.
+> **Eliminare solo i capitoli:** dentro **Capitoli Salvati**, il pulsante **`✕`** in alto a destra svuota solo i capitoli mantenendo metadati e configurazione.

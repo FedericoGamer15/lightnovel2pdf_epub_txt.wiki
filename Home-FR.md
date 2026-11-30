@@ -69,3 +69,6 @@ modal deploy modal_app.py
    - Choisissez la concurrence (**`3x Recommandé`**, jusqu'à `6x`) et lancez **Démarrer** *(500 chapitres en ~1,5 min avec backoff anti-Cloudflare `429` automatique)*.
 2. **Turbo Fetch (Rapide — Séquentiel) :** à utiliser depuis le Chapitre 1 si le sommaire est paginé.
 3. **Navigateur (Anti-blocage) :** repli pour les sites Cloudflare stricts ou SPA.
+
+> **Fonctionnement de l'index et du mode parallèle :** cliquer sur **Auto-Détecter** sur la page sommaire détecte automatiquement la liste des chapitres (en inversant l'ordre décroissant vers `1 -> N`) et inspecte le Chapitre 1 si le sélecteur de texte manque. Si le sommaire est paginé sur plusieurs pages, utilisez **Turbo Fetch** depuis le Chapitre 1.
+> **Effacer uniquement les chapitres :** dans **Chapitres enregistrés**, le bouton **`✕`** en haut à droite vide uniquement les chapitres en conservant les métadonnées et réglages.

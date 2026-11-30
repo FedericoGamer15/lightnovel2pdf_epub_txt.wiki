@@ -71,3 +71,6 @@ modal deploy modal_app.py
    - Escolha a concorrência (**`3x Recomendado`**, até `6x`), defina um limite se quiser e clique em **Iniciar Download** *(500 capítulos em ~1,5 minuto, com backoff automático anti-Cloudflare `429`)*.
 2. **Turbo Fetch (Rápido — Sequencial):** use a partir do Capítulo 1 quando o índice for paginado.
 3. **Navegador (Anti-bloqueio):** alternativa para sites com Cloudflare rígido ou SPA em JavaScript.
+
+> **Como funciona o índice e o modo paralelo:** ao clicar em **Auto-Detectar Página** na capa/índice da novel, a extensão detecta automaticamente a lista de capítulos (invertendo listas decrescentes para `1 -> N`) e analisa o Capítulo 1 em segundo plano se faltar o seletor de texto. Se o índice for paginado em várias páginas, use **Turbo Fetch** a partir do Capítulo 1.
+> **Apagar apenas capítulos:** dentro de **Capítulos Salvos**, use o botão **`✕`** no topo direito para limpar somente os capítulos mantendo metadados e configurações.

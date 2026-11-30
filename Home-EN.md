@@ -80,3 +80,6 @@ modal deploy modal_app.py
    - Pick concurrency (**`3x Recommended`**, up to `6x`), set an optional chapter limit, and click **Start Download** *(500 chapters download in ~1.5 minutes, with automatic anti-Cloudflare `429` backoff)*.
 2. **Turbo Fetch (Fast — Sequential):** start from Chapter 1 when the site paginates its chapter list.
 3. **Browser Nav (Anti-block):** fallback for strict Cloudflare or JS-rendered SPA sites.
+
+> **How Index Detection & Parallel Mode work:** clicking **Auto-Detect Page** on the novel cover/TOC page automatically detects the chapter link list (reversing descending lists to `1 -> N`) and peeks at Chapter 1 if the text selector is missing. If a site splits its index across multiple pages, use **Turbo Fetch** from Chapter 1.
+> **Clear chapters only:** inside the **Saved Chapters** dropdown, use the top-right **`✕`** button to clear only downloaded chapters while keeping metadata and site settings.

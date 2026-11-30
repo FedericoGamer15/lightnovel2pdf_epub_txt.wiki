@@ -69,3 +69,6 @@ modal deploy modal_app.py
    - Wähle die Parallelität (**`3x Empfohlen`**, bis `6x`) und starte den Download *(500 Kapitel in ~1,5 Min. mit automatischem Anti-Cloudflare-`429`-Backoff)*.
 2. **Turbo Fetch (Schnell — Sequenziell):** ab Kapitel 1 nutzen, wenn das Inhaltsverzeichnis paginiert ist.
 3. **Browser (Anti-Block):** Fallback für strenge Cloudflare- oder JS-SPA-Seiten.
+
+> **So funktionieren Index-Erkennung & Parallel-Modus:** Ein Klick auf **Auto-Erkennung** auf der Übersichtsseite erkennt automatisch alle Kapitellinks (kehrt absteigende Listen auf `1 -> N` um) und prüft Kapitel 1, falls der Text-Selektor fehlt. Bei mehrseitigen Inhaltsverzeichnissen nutze **Turbo Fetch** ab Kapitel 1.
+> **Nur Kapitel löschen:** Im Bereich **Gespeicherte Kapitel** löscht der **`✕`**-Button oben rechts nur die Kapitel, während Metadaten und Einstellungen erhalten bleiben.

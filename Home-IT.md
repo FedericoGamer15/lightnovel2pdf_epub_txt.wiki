@@ -36,3 +36,5 @@
   2. Scegli la lingua (`English -> Italiano`), l'intervallo di capitoli, il formato e (opzionale) **Potenza** (`1` predefinito ~50 MB RAM, fino a `30` in parallelo).
   3. Clicca su **Auto-detect names** per proteggere i nomi propri (`Origine = Destinazione`).
   4. Clicca su **Translate & Download**. *(Al primo avvio scarica un pacchetto lingua di ~17 MB, poi funziona 100% offline).*
+
+> **Motore di traduzione (Locale o Cloud):** per impostazione predefinita traduce **100% offline nel browser**. In alternativa puoi scegliere **Cloud: Hugging Face Space**, **Cloud: Modal.com** o **Dual Cloud (HF + Modal)** con server comunitari preconfigurati (o il tuo URL) usando 0 MB di RAM nel browser.

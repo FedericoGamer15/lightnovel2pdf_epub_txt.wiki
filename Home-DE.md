@@ -36,3 +36,5 @@
   2. Wähle Sprache (`English -> Deutsch`), Kapitelbereich, Format und optional **Leistung** (`1` Standard ~50 MB RAM, bis zu `30` parallel).
   3. Klicke auf **Auto-detect names**, um Eigennamen zu schützen (`Quelle = Ziel`).
   4. Klicke auf **Translate & Download**. *(Beim ersten Mal wird einmalig ein ~17-MB-Sprachpaket geladen).*
+
+> **Übersetzungs-Engine (Lokal oder Cloud):** übersetzt standardmäßig **100 % offline im Browser**. Optional kannst du **Cloud: Hugging Face Space**, **Cloud: Modal.com** oder **Dual-Cloud (HF + Modal)** mit vorkonfigurierten Community-Servern (oder eigener URL) ohne Browser-RAM nutzen.

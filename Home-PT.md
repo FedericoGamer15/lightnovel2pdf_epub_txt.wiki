@@ -38,3 +38,5 @@
   2. Escolha o idioma (`English -> Português`), intervalo de capítulos, formato e (opcional) **Potência** (`1` padrão ~50 MB RAM, até `30` em paralelo para acelerar).
   3. Clique em **Auto-detectar nomes** para proteger nomes próprios ou adicione regras `Origem = Destino`.
   4. Clique em **Traduzir e Baixar**. *(Na primeira vez baixa o pacote de idioma ~17 MB; depois funciona 100% offline).*
+
+> **Motor de tradução (Local ou Nuvem):** por padrão traduz **100% offline no navegador**. Opcionalmente você pode escolher **Nuvem: Hugging Face Space**, **Nuvem: Modal.com** ou **Nuvem Dupla (HF + Modal)** com servidores comunitários pré-configurados (ou sua própria URL) sem usar RAM do PC.

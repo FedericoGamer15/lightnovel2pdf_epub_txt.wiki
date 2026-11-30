@@ -47,3 +47,5 @@
 - **No detecta el botón Siguiente:** usa **Asistente Visual** y haz clic directamente en el botón "Next Chapter".
 - **Falta la portada:** abre *Metadatos del Libro* en el popup y sube cualquier imagen desde tu PC.
 - **Actualicé la extensión y no veo cambios:** pulsa **Recargar (↻)** en `chrome://extensions/` y refresca la pestaña de la novela (`F5`).
+
+> **Motor de traducción (Local o Nube):** por defecto traduce **100% offline en tu navegador**. Opcionalmente puedes elegir **Nube: Hugging Face Space**, **Nube: Modal.com** o **Nube Dual (HF + Modal)** con servidores comunitarios preconfigurados (o pegar tu propia URL) para traducir sin usar RAM de tu PC.

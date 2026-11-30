@@ -47,3 +47,5 @@
 - **Next button not detected:** run **Visual Wizard** and click the "Next Chapter" link directly.
 - **Missing cover image:** open *Book Metadata* in the popup and upload any local image.
 - **Updated the extension:** click **Reload (↻)** on `chrome://extensions/` and refresh the novel tab (`F5`).
+
+> **Translation Engine (Local or Cloud):** translates **100% offline in your browser** by default. Optionally switch to **Cloud: Hugging Face Space**, **Cloud: Modal.com**, or **Dual Cloud (HF + Modal)** with preconfigured community servers (or your own URL) using 0 MB browser RAM.

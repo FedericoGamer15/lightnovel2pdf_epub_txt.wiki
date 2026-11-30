@@ -1,4 +1,4 @@
-[Español](Home) · [English](Home-EN) · [Português](Home-PT) · [Français](Home-FR) · [Deutsch](Home-DE) · [Italiano](Home-IT)
+🇪🇸 [Español](Home) · 🇺🇸 [English](Home-EN) · 🇧🇷 [Português](Home-PT) · 🇫🇷 [Français](Home-FR) · 🇩🇪 [Deutsch](Home-DE) · 🇮🇹 [Italiano](Home-IT) · 🇰🇷 [한국어](Home-KO) · 🇯🇵 [日本語](Home-JA) · 🇨🇳 [中文](Home-ZH)
 
 # Guide Rapide — Novel Scraper Pro
 

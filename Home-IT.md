@@ -33,6 +33,6 @@
 - **Lingua originale:** scegli **PDF**, **EPUB** o **TXT** nel popup e clicca su **Download**.
 - **Tradotto (100% Offline):**
   1. Clicca su **Translate Offline (Open Studio)**.
-  2. Scegli la lingua (`English -> Italiano`), l'intervallo di capitoli e il formato.
+  2. Scegli la lingua (`English -> Italiano`), l'intervallo di capitoli, il formato e (opzionale) **Potenza** (`1` predefinito ~50 MB RAM, fino a `30` in parallelo).
   3. Clicca su **Auto-detect names** per proteggere i nomi propri (`Origine = Destinazione`).
   4. Clicca su **Translate & Download**. *(Al primo avvio scarica un pacchetto lingua di ~17 MB, poi funziona 100% offline).*

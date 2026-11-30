@@ -36,7 +36,7 @@
 - **Sin traducir:** en el mismo popup elige **PDF**, **EPUB** o **TXT** y pulsa **Descargar**.
 - **Traducido (100% Offline, sin límites):**
   1. Pulsa **Traducir Offline (Abrir Estudio)** — se abre una pestaña fija que no se cierra al cambiar de ventana.
-  2. Elige el idioma (ej. `English -> Español`), rango de capítulos y formato.
+  2. Elige el idioma (ej. `English -> Español`), rango de capítulos, formato y (opcional) **Potencia** (`1` por defecto ~50 MB RAM, o hasta `30` en paralelo para acelerar novelas largas).
   3. Pulsa **Auto-detectar nombres** para proteger nombres propios (`Peter`, `May`, etc.) o añade reglas `Origen = Destino` (ej. `Ancient One = La Anciana`).
   4. Pulsa **Traducir y Descargar**. *(La primera vez descarga el paquete de idioma ~17 MB y luego funciona 100% offline).*
 

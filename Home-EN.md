@@ -36,7 +36,7 @@
 - **Original language:** pick **PDF**, **EPUB**, or **TXT** right in the popup and click **Download**.
 - **Translated (100% Offline, no rate limits):**
   1. Click **Translate Offline (Open Studio)** — opens a dedicated tab that stays active in the background.
-  2. Pick the language pair, chapter range, and output format.
+  2. Pick the language pair, chapter range, output format, and optional **Power** (`1` default ~50 MB RAM, up to `30` parallel workers for faster translation on multi-core CPUs).
   3. Click **Auto-detect names** to shield character names (`Peter`, `May`, etc.) or add `Source = Target` rules.
   4. Click **Translate & Download**. *(First run downloads a ~17 MB language pack once; afterwards it works 100% offline).*
 

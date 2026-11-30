@@ -33,6 +33,6 @@
 - **Langue d'origine :** choisissez **PDF**, **EPUB** ou **TXT** dans le popup et cliquez sur **Download**.
 - **Traduit (100% Hors-Ligne) :**
   1. Cliquez sur **Translate Offline (Open Studio)**.
-  2. Choisissez la langue (`English -> Français`), la plage de chapitres et le format.
+  2. Choisissez la langue (`English -> Français`), la plage de chapitres, le format et (optionnel) **Puissance** (`1` par défaut ~50 Mo RAM, jusqu’à `30` en parallèle).
   3. Cliquez sur **Auto-detect names** pour protéger les noms propres (`Source = Cible`).
   4. Cliquez sur **Translate & Download**. *(Premier lancement : téléchargement unique de ~17 Mo, puis 100% hors-ligne).*

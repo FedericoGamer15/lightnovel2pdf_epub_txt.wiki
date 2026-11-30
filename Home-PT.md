@@ -35,6 +35,6 @@
 - **Idioma original:** escolha **PDF**, **EPUB** ou **TXT** no popup e clique em **Baixar**.
 - **Traduzido (100% Offline, sem limites):**
   1. Clique em **Traduzir Offline (Abrir Estúdio)**.
-  2. Escolha o idioma (`English -> Português`), intervalo de capítulos e formato.
+  2. Escolha o idioma (`English -> Português`), intervalo de capítulos, formato e (opcional) **Potência** (`1` padrão ~50 MB RAM, até `30` em paralelo para acelerar).
   3. Clique em **Auto-detectar nomes** para proteger nomes próprios ou adicione regras `Origem = Destino`.
   4. Clique em **Traduzir e Baixar**. *(Na primeira vez baixa o pacote de idioma ~17 MB; depois funciona 100% offline).*

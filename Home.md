@@ -49,3 +49,25 @@
 - **Actualicé la extensión y no veo cambios:** pulsa **Recargar (↻)** en `chrome://extensions/` y refresca la pestaña de la novela (`F5`).
 
 > **Motor de traducción (Local o Nube):** por defecto traduce **100% offline en tu navegador**. Opcionalmente puedes elegir **Nube: Hugging Face Space**, **Nube: Modal.com** o **Nube Dual (HF + Modal)** con servidores comunitarios preconfigurados (o pegar tu propia URL) para traducir sin usar RAM de tu PC.
+
+## Tu propio motor gratuito en la nube (Opcional)
+
+El Estudio ya incluye servidores comunitarios preconfigurados, pero si prefieres tu **propio motor personal gratuito** (sin compartir tráfico ni usar RAM en tu navegador), puedes crearlo en 2 minutos:
+
+### Opción A — Hugging Face Space (1 clic, 100% gratis)
+1. Crea una cuenta gratuita en [huggingface.co](https://huggingface.co).
+2. Abre [srfrederick37/bergamot-space](https://huggingface.co/spaces/srfrederick37/bergamot-space), haz clic en el menú **⋮** (arriba a la derecha) y pulsa **Duplicate this Space**.
+3. Déjalo en **ZeroGPU (Free)** -> **Duplicate Space** y espera ~1 minuto a que aparezca **Running**.
+4. En el Estudio de la extensión elige **Nube: Hugging Face Space**, pega tu nueva URL (`https://<tu-usuario>-<tu-space>.hf.space`) y pulsa **Probar conexión**.
+
+### Opción B — Modal.com (3 comandos, auto-escalable)
+1. Crea una cuenta gratuita en [modal.com](https://modal.com) (requiere Python instalado en tu PC).
+2. Descarga [`cloud/modal_app.py`](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/blob/main/cloud/modal_app.py) y ejecuta en la carpeta del archivo:
+```bash
+pip install modal
+modal setup
+modal deploy modal_app.py
+```
+3. Copia la URL `.modal.run` que imprime la consola, pégala en **Nube: Modal.com** y pulsa **Probar conexión**.
+
+> **Nube Dual:** si configuras ambos, selecciona **Nube Dual (Hugging Face + Modal)** para repartir los capítulos en paralelo con failover automático.

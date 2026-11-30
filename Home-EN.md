@@ -49,3 +49,25 @@
 - **Updated the extension:** click **Reload (↻)** on `chrome://extensions/` and refresh the novel tab (`F5`).
 
 > **Translation Engine (Local or Cloud):** translates **100% offline in your browser** by default. Optionally switch to **Cloud: Hugging Face Space**, **Cloud: Modal.com**, or **Dual Cloud (HF + Modal)** with preconfigured community servers (or your own URL) using 0 MB browser RAM.
+
+## Your Own Free Cloud Translator (Optional)
+
+The Studio already includes preconfigured community servers, or you can deploy your **own personal free engine** (dedicated speed, 0 MB browser RAM) in 2 minutes:
+
+### Option A — Hugging Face Space (1-click, 100% free)
+1. Create a free account at [huggingface.co](https://huggingface.co).
+2. Open [srfrederick37/bergamot-space](https://huggingface.co/spaces/srfrederick37/bergamot-space), click the **⋮** menu (top-right), and select **Duplicate this Space**.
+3. Keep **ZeroGPU (Free)** -> **Duplicate Space** and wait ~1 minute until it shows **Running**.
+4. In the Studio, choose **Cloud: Hugging Face Space**, paste your URL (`https://<your-user>-<your-space>.hf.space`), and click **Test connection**.
+
+### Option B — Modal.com (3 commands, auto-scaling)
+1. Create a free account at [modal.com](https://modal.com) (requires Python installed).
+2. Download [`cloud/modal_app.py`](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/blob/main/cloud/modal_app.py) and run in that folder:
+```bash
+pip install modal
+modal setup
+modal deploy modal_app.py
+```
+3. Copy the `.modal.run` URL printed in the terminal, paste it into **Cloud: Modal.com**, and click **Test connection**.
+
+> **Dual Cloud:** if you set up both, pick **Dual Cloud (Hugging Face + Modal)** to split chapters in parallel with automatic failover.

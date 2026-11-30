@@ -38,3 +38,25 @@
   4. Cliquez sur **Translate & Download**. *(Premier lancement : téléchargement unique de ~17 Mo, puis 100% hors-ligne).*
 
 > **Moteur de traduction (Local ou Cloud) :** traduit **100 % hors ligne dans votre navigateur** par défaut. Vous pouvez aussi choisir **Cloud : Hugging Face Space**, **Cloud : Modal.com** ou **Double Cloud (HF + Modal)** avec des serveurs communautaires préconfigurés (ou votre propre URL) sans utiliser la RAM du navigateur.
+
+## Votre propre moteur gratuit dans le cloud (Optionnel)
+
+Le Studio inclut déjà des serveurs communautaires préconfigurés, ou vous pouvez déployer votre **propre moteur personnel gratuit** (0 Mo de RAM dans le navigateur) en 2 minutes :
+
+### Option A — Hugging Face Space (1 clic, 100 % gratuit)
+1. Créez un compte gratuit sur [huggingface.co](https://huggingface.co).
+2. Ouvrez [srfrederick37/bergamot-space](https://huggingface.co/spaces/srfrederick37/bergamot-space), cliquez sur le menu **⋮** (en haut à droite) puis sur **Duplicate this Space**.
+3. Gardez **ZeroGPU (Free)** -> **Duplicate Space** et attendez ~1 minute que le statut affiche **Running**.
+4. Dans le Studio, choisissez **Cloud : Hugging Face Space**, collez votre URL (`https://<votre-compte>-<votre-space>.hf.space`) et cliquez sur **Tester**.
+
+### Option B — Modal.com (3 commandes, auto-scalable)
+1. Créez un compte gratuit sur [modal.com](https://modal.com) (Python requis).
+2. Téléchargez [`cloud/modal_app.py`](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/blob/main/cloud/modal_app.py) et exécutez :
+```bash
+pip install modal
+modal setup
+modal deploy modal_app.py
+```
+3. Copiez l'URL `.modal.run` affichée, collez-la dans **Cloud : Modal.com** et cliquez sur **Tester**.
+
+> **Double Cloud :** avec les deux URLs, choisissez **Double Cloud (HF + Modal)** pour traduire en parallèle avec bascule automatique.

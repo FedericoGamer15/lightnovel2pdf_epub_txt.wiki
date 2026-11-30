@@ -40,3 +40,25 @@
   4. Clique em **Traduzir e Baixar**. *(Na primeira vez baixa o pacote de idioma ~17 MB; depois funciona 100% offline).*
 
 > **Motor de tradução (Local ou Nuvem):** por padrão traduz **100% offline no navegador**. Opcionalmente você pode escolher **Nuvem: Hugging Face Space**, **Nuvem: Modal.com** ou **Nuvem Dupla (HF + Modal)** com servidores comunitários pré-configurados (ou sua própria URL) sem usar RAM do PC.
+
+## Seu próprio motor gratuito na nuvem (Opcional)
+
+O Estúdio já inclui servidores comunitários pré-configurados, mas se quiser seu **próprio motor pessoal gratuito** (0 MB de RAM no navegador), configure em 2 minutos:
+
+### Opção A — Hugging Face Space (1 clique, 100% grátis)
+1. Crie uma conta grátis em [huggingface.co](https://huggingface.co).
+2. Abra [srfrederick37/bergamot-space](https://huggingface.co/spaces/srfrederick37/bergamot-space), clique no menu **⋮** (canto superior direito) e escolha **Duplicate this Space**.
+3. Mantenha **ZeroGPU (Free)** -> **Duplicate Space** e aguarde ~1 minuto até aparecer **Running**.
+4. No Estúdio, selecione **Nuvem: Hugging Face Space**, cole sua URL (`https://<seu-usuario>-<seu-space>.hf.space`) e clique em **Testar conexão**.
+
+### Opção B — Modal.com (3 comandos, auto-escalável)
+1. Crie uma conta grátis em [modal.com](https://modal.com) (requer Python instalado).
+2. Baixe [`cloud/modal_app.py`](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/blob/main/cloud/modal_app.py) e execute na pasta do arquivo:
+```bash
+pip install modal
+modal setup
+modal deploy modal_app.py
+```
+3. Copie a URL `.modal.run` exibida no terminal, cole em **Nuvem: Modal.com** e clique em **Testar conexão**.
+
+> **Nuvem Dupla:** configurando ambos, escolha **Nuvem Dupla (Hugging Face + Modal)** para dividir capítulos em paralelo com failover automático.

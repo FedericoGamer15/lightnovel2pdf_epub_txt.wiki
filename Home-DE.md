@@ -60,3 +60,12 @@ modal deploy modal_app.py
 3. Kopiere die angezeigte `.modal.run`-URL, füge sie unter **Cloud: Modal.com** ein und klicke auf **Testen**.
 
 > **Dual-Cloud:** Wenn du beide einrichtest, wähle **Dual-Cloud (HF + Modal)** für parallele Übersetzung mit automatischem Failover.
+
+## Download-Engines (Maximale Geschwindigkeit)
+
+1. **Turbo Index (Parallel — Empfohlen):**
+   - Auf einer neuen Seite einmal **Visueller Assistent** (oder **Auto-Erkennung**) nutzen, um Selektoren zu speichern.
+   - Öffne die **Haupt-/Inhaltsverzeichnis-Seite** der Novel und klicke **Auto-Erkennung** -> erkennt alle Kapitel automatisch und wählt **Turbo Index (Parallel)**.
+   - Wähle die Parallelität (**`3x Empfohlen`**, bis `6x`) und starte den Download *(500 Kapitel in ~1,5 Min. mit automatischem Anti-Cloudflare-`429`-Backoff)*.
+2. **Turbo Fetch (Schnell — Sequenziell):** ab Kapitel 1 nutzen, wenn das Inhaltsverzeichnis paginiert ist.
+3. **Browser (Anti-Block):** Fallback für strenge Cloudflare- oder JS-SPA-Seiten.

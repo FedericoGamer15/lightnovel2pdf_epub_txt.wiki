@@ -71,3 +71,12 @@ modal deploy modal_app.py
 3. Copy the `.modal.run` URL printed in the terminal, paste it into **Cloud: Modal.com**, and click **Test connection**.
 
 > **Dual Cloud:** if you set up both, pick **Dual Cloud (Hugging Face + Modal)** to split chapters in parallel with automatic failover.
+
+## Download Engines (Maximum Speed)
+
+1. **Turbo Index (Parallel — Recommended for fastest downloads):**
+   - On a new site, run **Visual Wizard** (or **Auto-Detect**) once to save metadata & text selectors.
+   - Open the novel's **main / Table of Contents page** (where the chapter list is visible) and click **Auto-Detect Page** -> it reports the exact chapter count (e.g. *1200 chaps*) and selects **Turbo Index (Parallel)**.
+   - Pick concurrency (**`3x Recommended`**, up to `6x`), set an optional chapter limit, and click **Start Download** *(500 chapters download in ~1.5 minutes, with automatic anti-Cloudflare `429` backoff)*.
+2. **Turbo Fetch (Fast — Sequential):** start from Chapter 1 when the site paginates its chapter list.
+3. **Browser Nav (Anti-block):** fallback for strict Cloudflare or JS-rendered SPA sites.

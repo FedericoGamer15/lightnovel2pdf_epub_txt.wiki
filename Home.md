@@ -71,3 +71,12 @@ modal deploy modal_app.py
 3. Copia la URL `.modal.run` que imprime la consola, pégala en **Nube: Modal.com** y pulsa **Probar conexión**.
 
 > **Nube Dual:** si configuras ambos, selecciona **Nube Dual (Hugging Face + Modal)** para repartir los capítulos en paralelo con failover automático.
+
+## Motores de descarga (Máxima velocidad)
+
+1. **Turbo Índice (Paralelo — Recomendado para máxima velocidad):**
+   - Si es un sitio nuevo, usa primero el **Asistente Visual** (o **Auto-Detectar**) para guardar el selector de texto y metadatos.
+   - Ve a la **página principal / índice** de la novela (donde aparece la lista de capítulos) y pulsa **Auto-Detectar Página** -> te avisará cuántos capítulos exactos detectó (ej. *1200 caps*) y seleccionará **Turbo Índice (Paralelo)**.
+   - Elige la concurrencia (**`3x Recomendado`**; hasta `6x`), pon el límite de capítulos si deseas y pulsa **Iniciar Descarga** *(500 capítulos bajan en ~1.5 minutos; si aparece un bloqueo `429` de Cloudflare, frena y reintenta solo)*.
+2. **Turbo Fetch (Rápido — Secuencial):** úsalo desde el Capítulo 1 cuando el índice esté paginado o cargue dinámicamente.
+3. **Navegador (Anti-bloqueo):** úsalo como último recurso en webs con Cloudflare muy estricto o renderizado 100% JavaScript (SPA).

@@ -60,3 +60,12 @@ modal deploy modal_app.py
 3. Copiez l'URL `.modal.run` affichée, collez-la dans **Cloud : Modal.com** et cliquez sur **Tester**.
 
 > **Double Cloud :** avec les deux URLs, choisissez **Double Cloud (HF + Modal)** pour traduire en parallèle avec bascule automatique.
+
+## Moteurs de téléchargement (Vitesse maximale)
+
+1. **Turbo Index (Parallèle — Recommandé) :**
+   - Sur un nouveau site, utilisez l'**Assistant Visuel** (ou **Auto-Détecter**) une fois pour enregistrer les sélecteurs.
+   - Ouvrez la **page sommaire / accueil** du roman et cliquez sur **Auto-Détecter** -> l'extension détecte le nombre exact de chapitres et sélectionne **Turbo Index (Parallèle)**.
+   - Choisissez la concurrence (**`3x Recommandé`**, jusqu'à `6x`) et lancez **Démarrer** *(500 chapitres en ~1,5 min avec backoff anti-Cloudflare `429` automatique)*.
+2. **Turbo Fetch (Rapide — Séquentiel) :** à utiliser depuis le Chapitre 1 si le sommaire est paginé.
+3. **Navigateur (Anti-blocage) :** repli pour les sites Cloudflare stricts ou SPA.

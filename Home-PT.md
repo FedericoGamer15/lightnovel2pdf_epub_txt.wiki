@@ -1,0 +1,40 @@
+[Español](Home) · [English](Home-EN) · [Português](Home-PT) · [Français](Home-FR) · [Deutsch](Home-DE) · [Italiano](Home-IT)
+
+# Guia Rápido — Novel Scraper Pro
+
+## 1. Instalação (30 segundos)
+
+1. Baixe **`novel-scraper-pro-v7.5.0.zip`** em [Releases](https://github.com/FedericoGamer15/lightnovel2pdf_epub_txt/releases/latest) e **extraia** em uma pasta fixa.
+2. Abra a página de extensões do seu navegador:
+
+| Navegador | Endereço |
+| :--- | :--- |
+| **Google Chrome** | `chrome://extensions/` |
+| **Brave** | `brave://extensions/` |
+| **Microsoft Edge** | `edge://extensions/` |
+| **Opera / Opera GX** | `opera://extensions/` |
+| **Vivaldi** | `vivaldi://extensions/` |
+
+3. Ative o **Modo do desenvolvedor** (canto superior direito).
+4. Clique em **Carregar sem compactação** e selecione a pasta extraída.
+
+---
+
+## 2. Baixar uma Novel (3 passos)
+
+1. **Abra o Capítulo 1** (ou a capa) da novel no navegador.
+2. Abra a extensão e clique em **Auto-Detectar Página** *(ou use o **Assistente Visual**)*.
+3. Defina o limite de capítulos (`0 = todos`) e clique em **Iniciar Download**.
+   - **Turbo Fetch:** download rápido em segundo plano (recomendado).
+   - **Navegador:** use apenas se o site bloquear requisições (Cloudflare).
+
+---
+
+## 3. Exportar e Traduzir Offline
+
+- **Idioma original:** escolha **PDF**, **EPUB** ou **TXT** no popup e clique em **Baixar**.
+- **Traduzido (100% Offline, sem limites):**
+  1. Clique em **Traduzir Offline (Abrir Estúdio)**.
+  2. Escolha o idioma (`English -> Português`), intervalo de capítulos e formato.
+  3. Clique em **Auto-detectar nomes** para proteger nomes próprios ou adicione regras `Origem = Destino`.
+  4. Clique em **Traduzir e Baixar**. *(Na primeira vez baixa o pacote de idioma ~17 MB; depois funciona 100% offline).*
